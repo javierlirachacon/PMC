@@ -1,0 +1,5 @@
+{
+  "name": "Simulateur Subventions Maroc",
+  "description": "Un simulateur intelligent pour identifier les programmes de subvention étatiques (Maroc PME, AMDIE, etc.) adaptés aux entreprises marocaines.",
+  "requestFramePermissions": []
+}
